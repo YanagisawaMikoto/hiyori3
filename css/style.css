@@ -1155,7 +1155,9 @@ ul {
 ======================================== */
 .style-gallery__slider {
   width: 100%;
-  max-width: 280px; 
+  max-width: 375px; 
+  overflow: hidden;      /* ここを追加 */
+  margin: 0 auto;        /* 中央寄せ（お好みで） */
 }
 
 .style-gallery__list {
@@ -1286,6 +1288,7 @@ ul {
   /* スライダー（PC: 3つ表示） */
   .style-gallery__slider {
     max-width: 980px; /* 300px × 3 + gap 40px × 2 = 980px */
+    overflow: hidden;    /* 念のためここにも書いておくと安心 */
   }
 
   .style-gallery__list {
